@@ -1,12 +1,10 @@
-# Supplementary Material: LLM-SR with local LLMs on synthetic p-OTFTs
+# Moved
 
-This repository holds the supplementary material of the paper on applying LLM-SR, with locally served LLMs, to the LLM-SR benchmarks and to synthetic p-type organic thin-film transistors.
+This repository is archived. The paper, its Supplementary Material, and all code, data, and run
+records are now in a single repository:
 
-[supplementary.pdf](supplementary.pdf) contains:
+**https://github.com/RodrigoSantosB/OTFT-SR**
 
-- S1. Discovered expressions for Org2 and Org3
-- S2. RMSE and Kolmogorov-Smirnov tables
-- S3. Error distributions
-- S4. 100-sample convergence, per-curve OOD error, and split overlap
-- S5. Threats to validity
-- S6. Provenance of the prior runs
+- Paper: https://github.com/RodrigoSantosB/OTFT-SR/blob/main/paper/paper.pdf
+- Supplementary Material: https://github.com/RodrigoSantosB/OTFT-SR/blob/main/paper/supplementary.pdf
+- Raw run logs: https://doi.org/10.5281/zenodo.25190495
